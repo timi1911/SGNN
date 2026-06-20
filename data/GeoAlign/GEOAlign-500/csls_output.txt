@@ -1,0 +1,40 @@
+
+--- New CLSC Test Output ---
+
+accurate results: hits@[1, 5, 10, 50] = [0.08 1.08 1.54 8.69], mr = 473.351, mrr = 0.011
+
+--- New CLSC Test Output ---
+
+accurate results: hits@[1, 5, 10, 50] = [0.15 0.77 1.62 8.08], mr = 475.540, mrr = 0.011
+
+--- New CLSC Test Output ---
+
+accurate results: hits@[1, 5, 10, 50] = [0.08 0.77 1.69 8.23], mr = 479.693, mrr = 0.010
+
+--- New CLSC Test Output ---
+
+accurate results: hits@[1, 5, 10, 50] = [0.08 0.85 1.62 7.69], mr = 479.055, mrr = 0.010
+
+--- New CLSC Test Output ---
+
+accurate results: hits@[1, 5, 10, 50] = [0.08 0.54 1.46 8.15], mr = 481.536, mrr = 0.010
+11111111111111
+--- New CLSC Test Output ---
+
+accurate results: hits@[1, 5, 10, 50] = [0.38 1.31 2.69 8.69], mr = 466.904, mrr = 0.015
+
+--- New CLSC Test Output ---
+
+accurate results: hits@[1, 5, 10, 50] = [0.31 1.46 2.31 9.  ], mr = 467.215, mrr = 0.014
+
+--- New CLSC Test Output ---
+
+accurate results: hits@[1, 5, 10, 50] = [0.31 1.15 2.69 8.46], mr = 475.494, mrr = 0.013
+
+--- New CLSC Test Output ---
+
+accurate results: hits@[1, 5, 10, 50] = [0.23 0.85 2.   7.54], mr = 474.162, mrr = 0.012
+
+--- New CLSC Test Output ---
+
+accurate results: hits@[1, 5, 10, 50] = [0.15 0.85 1.23 7.92], mr = 477.085, mrr = 0.010

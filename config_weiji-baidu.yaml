@@ -1,0 +1,35 @@
+pretrain_config: TransE
+g_config: DistMult
+d_config: TransE
+test_batch_size: 100
+task:
+  dir: data/GeoAlignHITL1/GEOAlign-1k
+  type: link
+adv:
+  n_sample: 5
+  n_epoch: 50
+  n_batch: 100
+  epoch_per_test: 20
+  temperature: 1.0
+TransE:
+  dim: 50
+  margin: 3
+  p: 1
+  n_epoch: 200
+  n_batch: 200
+  epoch_per_test: 50
+  model_file: transe_backup.mdl
+DistMult:
+  dim: 50
+  lam: 1
+  n_sample: 20
+  sample_freq: 1
+  n_epoch: 400
+  n_batch: 200
+  epoch_per_test: 50
+  model_file: distmult.mdl
+log:
+  dump_config: false
+  to_file: false
+  dir: ./log
+  prefix:

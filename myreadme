@@ -1,0 +1,17 @@
+
+Python 3.6
+Pytorch  0.4.1
+PyYAML
+nvidia-smi
+keras >=2.2.4
+Tensorflow  >=1.13.1    (1.14.0)
+scipy
+Numpy
+
+Pretrain(for example):
+python pretrain.py --config=config_weiji-baidu.yaml --pretrain_config=TransE
+python pretrain.py --config=config_weiji-baidu.yaml --pretrain_config=DistMult
+(this will generate a pretrained model file)
+Adversarial train:
+python gan_train.py --config=config_weiji-baidu.yaml --g_config=TransE --d_config=DistMult
+(make sure that G model and D model are both pretrained)
